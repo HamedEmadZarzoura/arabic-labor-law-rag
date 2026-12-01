@@ -57,8 +57,7 @@ The law text comes from the Saudi Bureau of Experts page (laws.boe.gov.sa, Saudi
 
 ## Evaluation
 
-Tested on a set of Arabic questions with known answers, including questions the law does not cover. See [`docs/test_questions.md`](docs/test_questions.md).
-
+Tested on a set of Arabic questions with known answers, including questions the law does not cover.
 Result: **15 of 15 answered correctly** (manual check by the author, Dec 1, 2026).
 
 ## Limits
